@@ -1,0 +1,15 @@
+{
+	"version": "2.0.0",
+	"tasks": [
+		{
+			"label": "build",
+			"type": "shell",
+			"command": "export JAVA_HOME=/home/dario/.sdkman/candidates/java/19.0.2-open;mvn clean package -P develop -s /home/dario/Clienti/clienti/maggioli/maven/settings-gcloud.xml"
+		},
+		{
+			"label": "tree",
+			"type": "shell",
+			"command": "export JAVA_HOME=/home/dario/.sdkman/candidates/java/19.0.2-open;mvn dependency:tree -s /home/dario/Clienti/clienti/maggioli/maven/settings-gcloud.xml -Dverbose"
+		},
+	],
+}
