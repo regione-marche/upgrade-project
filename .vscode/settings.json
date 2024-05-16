@@ -1,9 +1,0 @@
-{
-    "java.configuration.runtimes": [
-        {
-            "name": "JavaSE-19",
-            "path": "/home/dario/.sdkman/candidates/java/19.0.2-open",
-            "default": true
-        },
-    ],
-}
